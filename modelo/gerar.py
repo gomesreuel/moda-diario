@@ -6,6 +6,8 @@ Saída: publicacoes/AAAA-MM-DD/card.jpg, reel.mp4, capa.jpg e legenda.txt
 import json, os, subprocess, sys, urllib.parse
 import numpy as np, scipy.io.wavfile as wf
 from playwright.sync_api import sync_playwright
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import trilha
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 FPS = 30
@@ -90,7 +92,7 @@ def main(pauta):
         br.close()
     if erros: raise SystemExit('Erro na página: ' + '; '.join(erros))
     wav = os.path.join(dest, 'musica.wav')
-    musica(dur, int(D['data'].replace('-', '')), wav)
+    trilha.compor(dur, int(D['data'].replace('-', '')), wav)
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', tmp, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k',
                     '-shortest', '-movflags', '+faststart', os.path.join(dest, 'reel.mp4')], check=True)
     os.remove(tmp); os.remove(wav)
