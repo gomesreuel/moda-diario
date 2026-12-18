@@ -1,0 +1,306 @@
+[
+ {
+  "n": 1,
+  "tema": "Arte no currículo integrado",
+  "angulo": "Por que Arte é componente obrigatório também no ensino médio integrado ao técnico",
+  "fontes_sugeridas": "LDB, art. 26, § 2º",
+  "status": "feito",
+  "data": "2026-12-18"
+ },
+ {
+  "n": 2,
+  "tema": "Trabalho como princípio educativo",
+  "angulo": "O que significa na aula de Arte",
+  "fontes_sugeridas": "Saviani (2007); Ramos (2008)",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 3,
+  "tema": "Perfil profissional de conclusão",
+  "angulo": "Como a Arte contribui para o perfil do egresso",
+  "fontes_sugeridas": "CNCT; Resolução CNE/CP nº 1/2021",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 4,
+  "tema": "Catálogo Nacional de Cursos Técnicos",
+  "angulo": "Onde estão os cursos de arte no CNCT (eixo Produção Cultural e Design)",
+  "fontes_sugeridas": "CNCT (MEC)",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 5,
+  "tema": "CBO e as profissões artísticas",
+  "angulo": "Como a Classificação Brasileira de Ocupações ajuda a planejar",
+  "fontes_sugeridas": "CBO (Ministério do Trabalho)",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 6,
+  "tema": "Prática profissional e estágio",
+  "angulo": "Diferença entre prática profissional e estágio em cursos de arte",
+  "fontes_sugeridas": "Resolução CNE/CP nº 1/2021",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 7,
+  "tema": "Avaliação por portfólio",
+  "angulo": "Como avaliar processo e produto em Arte",
+  "fontes_sugeridas": "literatura de avaliação formativa",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 8,
+  "tema": "Projeto integrador com Arte",
+  "angulo": "Como integrar Arte às disciplinas técnicas",
+  "fontes_sugeridas": "DCN da EPT",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 9,
+  "tema": "Saberes do território",
+  "angulo": "Mestres e mestras da cultura popular na escola",
+  "fontes_sugeridas": "Lei 10.639/2003; Lei 11.645/2008",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 10,
+  "tema": "Educação antirracista em Arte",
+  "angulo": "O que a Lei 10.639 pede às aulas de Arte",
+  "fontes_sugeridas": "Lei 10.639/2003; Parecer CNE/CP 3/2004",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 11,
+  "tema": "Arte e acessibilidade",
+  "angulo": "Como planejar aulas de Arte acessíveis",
+  "fontes_sugeridas": "Lei Brasileira de Inclusão (Lei 13.146/2015)",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 12,
+  "tema": "Cursos FIC em arte",
+  "angulo": "Como organizar um curso de Formação Inicial e Continuada",
+  "fontes_sugeridas": "Guia Pronatec de Cursos FIC; DCN EPT",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 13,
+  "tema": "Ementa que não é lista de conteúdos",
+  "angulo": "Como escrever ementa com competências e saberes",
+  "fontes_sugeridas": "DCN EPT",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 14,
+  "tema": "Direitos autorais na sala de aula",
+  "angulo": "Usar obras de terceiros com responsabilidade",
+  "fontes_sugeridas": "Lei 9.610/1998",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 15,
+  "tema": "Domínio público como acervo",
+  "angulo": "Onde achar obras em domínio público para as aulas",
+  "fontes_sugeridas": "Lei 9.610/1998, art. 41",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 16,
+  "tema": "Economia criativa e trabalho artístico",
+  "angulo": "O que estudantes precisam saber sobre o mercado da arte",
+  "fontes_sugeridas": "fontes oficiais de economia criativa",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 17,
+  "tema": "Cadeia produtiva da arte",
+  "angulo": "Criação, produção, difusão, fruição e preservação",
+  "fontes_sugeridas": "UNESCO (2009), Framework for Cultural Statistics",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 18,
+  "tema": "Trabalho, técnica e tecnologia",
+  "angulo": "Três conceitos para a aula de Arte na EPT",
+  "fontes_sugeridas": "Vieira Pinto (2005); Saviani (2007)",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 19,
+  "tema": "Mostra e festival como prática",
+  "angulo": "Eventos escolares como prática profissional",
+  "fontes_sugeridas": "DCN EPT",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 20,
+  "tema": "Curadoria com estudantes",
+  "angulo": "Como montar uma exposição na escola",
+  "fontes_sugeridas": "literatura de curadoria educativa",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 21,
+  "tema": "Arte e tecnologia digital",
+  "angulo": "Criação digital no curso técnico",
+  "fontes_sugeridas": "BNCC Arte (competência 5 geral)",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 22,
+  "tema": "Notório saber",
+  "angulo": "Quem pode dar aula na EPT por notório saber",
+  "fontes_sugeridas": "LDB, art. 61, IV",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 23,
+  "tema": "Formação docente para a EPT",
+  "angulo": "Caminhos de formação para o professor de Arte",
+  "fontes_sugeridas": "ProfEPT; Resolução CNE/CP nº 1/2021",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 24,
+  "tema": "Pesquisa na prática docente",
+  "angulo": "O professor de Arte como pesquisador",
+  "fontes_sugeridas": "ProfEPT",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 25,
+  "tema": "Interdisciplinaridade",
+  "angulo": "Arte e as disciplinas técnicas em diálogo",
+  "fontes_sugeridas": "DCN EPT",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 26,
+  "tema": "Laicidade e diversidade",
+  "angulo": "Como tratar manifestações religiosas como cultura",
+  "fontes_sugeridas": "Constituição, art. 5º, VI; LDB, art. 33",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 27,
+  "tema": "Planejamento por competências",
+  "angulo": "Como planejar aulas de Arte por competências",
+  "fontes_sugeridas": "DCN EPT",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 28,
+  "tema": "Metodologias ativas em Arte",
+  "angulo": "Projeto, oficina e ateliê na EPT",
+  "fontes_sugeridas": "literatura de metodologias ativas",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 29,
+  "tema": "Música no curso técnico",
+  "angulo": "Possibilidades da música na formação profissional",
+  "fontes_sugeridas": "Lei 11.769/2008 e LDB, art. 26, § 6º",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 30,
+  "tema": "Teatro e comunicação profissional",
+  "angulo": "Como o teatro forma para o mundo do trabalho",
+  "fontes_sugeridas": "BNCC Arte",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 31,
+  "tema": "Dança e corpo no trabalho",
+  "angulo": "Consciência corporal e saúde do trabalhador",
+  "fontes_sugeridas": "BNCC Arte",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 32,
+  "tema": "Artes visuais e design",
+  "angulo": "Pontes entre artes visuais e cursos de design",
+  "fontes_sugeridas": "CNCT",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 33,
+  "tema": "Patrimônio cultural",
+  "angulo": "Educação patrimonial no curso técnico",
+  "fontes_sugeridas": "IPHAN, educação patrimonial",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 34,
+  "tema": "Portfólio profissional do estudante",
+  "angulo": "Como ajudar o estudante a montar o portfólio",
+  "fontes_sugeridas": "prática docente",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 35,
+  "tema": "Segurança no ateliê e no palco",
+  "angulo": "Cuidados de segurança em atividades artísticas",
+  "fontes_sugeridas": "normas de segurança aplicáveis",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 36,
+  "tema": "Avaliação formativa em Arte",
+  "angulo": "Feedback que ajuda a aprender",
+  "fontes_sugeridas": "literatura de avaliação formativa",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 37,
+  "tema": "Mundo do trabalho e cultura local",
+  "angulo": "Pesquisar quem trabalha com arte na cidade",
+  "fontes_sugeridas": "prática docente",
+  "status": "pendente",
+  "data": null
+ },
+ {
+  "n": 38,
+  "tema": "Ferramentas livres do MODA",
+  "angulo": "Apps gratuitos para aulas de Arte (link na bio)",
+  "fontes_sugeridas": "gomesreuel.github.io/moda",
+  "status": "pendente",
+  "data": null
+ }
+]

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'AB';src:url(fonts/ArchivoBlack.ttf)}
+@font-face{font-family:'DM';src:url(fonts/DMSans.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow:hidden}
+body{font-family:'DM',sans-serif;color:#1E1A17;position:relative;background:var(--bg)}
+.a{position:absolute}
+.H{font-family:'AB';font-weight:400;line-height:1.05;letter-spacing:-.5px}
+.pn{position:absolute;background:#F3E6C8;border:8px solid #1E1A17;overflow:hidden}
+.saw{position:absolute;left:0;right:0;height:30px;background:conic-gradient(from 135deg at 50% 0,var(--bg) 90deg,transparent 0) 0 0/30px 30px repeat-x}
+.saw.b{bottom:0;background:conic-gradient(from -45deg at 50% 100%,var(--bg) 90deg,transparent 0) 0 0/30px 30px repeat-x}
+.kick{display:flex;align-items:center;gap:14px;font-weight:700;letter-spacing:4px;text-transform:uppercase;color:var(--ac)}
+.kick i{width:20px;height:20px;transform:rotate(45deg);background:#C8902E;border:2px solid #1E1A17;flex:none}
+.pt{display:flex;gap:18px;align-items:flex-start;line-height:1.28}
+.pt::before{content:"";flex:none;transform:rotate(45deg);background:var(--ac);border:3px solid #1E1A17}
+.ft{position:absolute;display:flex;align-items:center;justify-content:space-between}
+.ft .m{display:flex;align-items:center;gap:10px}.ft svg{flex:none}
+.cart{display:inline-block;background:#1E1A17;color:#F3E6C8;box-shadow:10px 10px 0 #C8902E}
+.sc{position:absolute;inset:0;display:none}
+</style></head><body><div id="root"></div>
+<script>
+const Q=new URLSearchParams(location.search), MODO=Q.get('m')||'card';
+const D=JSON.parse(decodeURIComponent(Q.get('d')));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// paleta armorial do MODA: a cor de fundo muda com o dia da semana
+const PAL=[['#24366B','#24366B'],['#2F5D3A','#2F5D3A'],['#6E1F2A','#6E1F2A'],['#4A4F57','#24366B'],['#A63D1F','#6E1F2A'],['#24366B','#2F5D3A'],['#2F5D3A','#6E1F2A']];
+const wd=new Date(D.data+'T12:00:00').getDay(); const [BG,AC]=PAL[wd];
+document.body.style.setProperty('--bg',BG); document.body.style.setProperty('--ac',AC);
+const ML=(s)=>`<svg width="${s}" height="${s*.86}" viewBox="0 0 210 180"><polygon points="10,10 58,91 58,170 10,170" fill="#1E1A17"/><polygon points="10,10 62,10 105,82.4 105,170" fill="#24366B"/><polygon points="200,10 148,10 105,82.4 105,170" fill="#24366B"/><polygon points="200,10 152,91 152,170 200,170" fill="#1E1A17"/></svg>`;
+const SUN=s=>{let r='';for(let i=0;i<16;i++){const p=i%2?'-12,-70 12,-70 0,-108':'-14,-70 14,-70 0,-126';r+=`<polygon points="${p}" transform="rotate(${i*22.5})" fill="${i%2?'#A63D1F':'#1E1A17'}"/>`}
+ return `<svg width="${s}" height="${s}" viewBox="-130 -130 260 260"><g class="rays">${r}</g><circle r="58" fill="#C8902E" stroke="#1E1A17" stroke-width="7"/><circle r="30" fill="#F3E6C8" stroke="#1E1A17" stroke-width="6"/><circle r="10" fill="#1E1A17"/></svg>`};
+const R=document.getElementById('root');
+Promise.all([document.fonts.load('40px AB'),document.fonts.load('700 40px DM'),document.fonts.load('40px DM')]).then(()=>{
+if(MODO==='card'){
+ document.body.style.width='1080px';document.body.style.height='1080px';
+ R.innerHTML=`<div class="pn" style="inset:44px"><div class="saw"></div><div class="saw b"></div>
+  <div class="a" style="right:44px;top:56px">${SUN(120)}</div>
+  <div class="a" style="left:56px;right:200px;top:72px"><div class="kick" style="font-size:22px"><i></i>${esc(D.serie)}</div></div>
+  <h1 class="a H" id="tt" style="left:56px;right:190px;top:120px;font-size:84px">${esc(D.titulo)}</h1>
+  <div class="a" id="pp" style="left:56px;right:56px;display:grid;gap:18px">${D.pontos.map(p=>`<div class="pt" style="font-size:40px">${esc(p)}</div>`).join('')}</div>
+  <p class="a" id="fo" style="left:56px;right:56px;font-size:18px;color:#4f453c">${D.fonte?('Fonte: '+esc(D.fonte)):''}</p>
+  <div class="ft" style="left:56px;right:56px;bottom:52px"><span class="m">${ML(48)}<b class="H" style="font-size:28px">MODA</b></span><span style="font:700 22px 'DM'">@moda.docente · arte na EPT</span></div></div>`;
+ document.querySelectorAll('.pt').forEach(e=>e.style.setProperty('--x','1'));
+ const st=document.createElement('style');st.textContent='.pt::before{width:20px;height:20px;margin-top:9px}';document.head.appendChild(st);
+ // ajusta título e pontos para caber
+ const tt=document.getElementById('tt'),pp=document.getElementById('pp'),fo=document.getElementById('fo');
+ let fs=84; while(tt.offsetHeight>330&&fs>44){fs-=2;tt.style.fontSize=fs+'px'}
+ let ps=40, y;
+ const lay=()=>{y=120+tt.offsetHeight+50; pp.style.top=y+'px'; pp.style.gap=Math.round(ps*.7)+'px'; pp.querySelectorAll('.pt').forEach(e=>e.style.fontSize=ps+'px')};
+ lay(); while(y+pp.offsetHeight>820&&ps>22){ps--;lay()}
+ while(y+pp.offsetHeight>820&&fs>40){fs-=2;tt.style.fontSize=fs+'px';lay()}
+ fo.style.top=(y+pp.offsetHeight+26)+'px';
+ window.DUR=0;
+}else{
+ document.body.style.width='1080px';document.body.style.height='1920px';
+ const st=document.createElement('style');st.textContent='.pt::before{width:28px;height:28px;margin-top:12px}';document.head.appendChild(st);
+ R.innerHTML=`<div class="pn" style="inset:40px"><div class="saw"></div><div class="saw b"></div>
+  <div class="a sun" style="right:50px;top:80px">${SUN(200)}</div>
+  <div class="a" style="left:64px;top:150px"><div class="kick" style="font-size:28px"><i></i>${esc(D.serie)}</div></div>
+  <div class="sc" id="s1"><h1 class="a H tt" style="left:64px;right:64px;top:360px;font-size:96px">${esc(D.titulo)}</h1>
+   <p class="a ch" style="left:64px;right:64px;top:0;font-size:46px;line-height:1.3;color:#4f453c">${esc(D.chamada||'')}</p></div>
+  ${D.pontos.map((p,i)=>`<div class="sc pts" id="p${i}"><div class="a H" style="left:64px;top:330px;font-size:220px;color:var(--ac);opacity:.9">${i+1}</div>
+    <div class="a pt" style="left:64px;right:64px;top:640px;font-size:68px;font-weight:700">${esc(p)}</div></div>`).join('')}
+  <div class="sc" id="s9"><h2 class="a H" style="left:64px;right:64px;top:380px;font-size:92px">Salve e mande para quem ensina arte na EPT</h2>
+   <div class="a" style="left:64px;top:900px"><span class="cart H" style="font-size:44px;padding:18px 28px 22px">@moda.docente</span></div>
+   <p class="a" style="left:64px;right:64px;top:1080px;font-size:36px;font-weight:700">Ferramentas livres no link da bio</p>
+   <p class="a" style="left:64px;right:64px;top:1180px;font-size:26px;color:#4f453c">${D.fonte?('Fonte: '+esc(D.fonte)):''}</p></div>
+  <div class="ft" style="left:64px;right:64px;bottom:70px"><span class="m">${ML(60)}<b class="H" style="font-size:36px">MODA</b></span><span style="font:700 28px 'DM'">arte na EPT</span></div></div>`;
+ const tt=document.querySelector('.tt'),ch=document.querySelector('.ch'),s1=document.getElementById('s1');
+ s1.style.display='block';
+ let fs=110;while(tt.offsetHeight>620&&fs>60){fs-=2;tt.style.fontSize=fs+'px'}
+ ch.style.top=(360+tt.offsetHeight+60)+'px';
+ document.querySelectorAll('.pts').forEach(sc=>{sc.style.display='block';const e=sc.querySelector('.pt');let f=68;while(e.offsetHeight>760&&f>44){f-=2;e.style.fontSize=f+'px'}sc.style.display='none'});
+ const n=D.pontos.length, T0=3.5, TP=4.2, TE=5;
+ window.DUR=T0+n*TP+TE;
+ const cl=x=>Math.max(0,Math.min(1,x)),ez=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+ const show=(id,a,b,t)=>{const e=document.getElementById(id);const on=t>=a&&t<b;e.style.display=on?'block':'none';if(!on)return;const k=Math.min((t-a)/.5,(b-t)/.35);e.style.opacity=cl(k);e.style.transform=`translateY(${(1-ez(cl((t-a)/.5)))*60}px)`};
+ window.draw=t=>{show('s1',0,T0,t);D.pontos.forEach((p,i)=>show('p'+i,T0+i*TP,T0+(i+1)*TP,t));show('s9',T0+n*TP,window.DUR+1,t);document.querySelector('.rays').setAttribute('transform',`rotate(${t*20})`)};
+ draw(0);
+}
+window.READY=1;});
+</script></body></html>
