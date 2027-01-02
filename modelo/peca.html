@@ -22,7 +22,7 @@ body{font-family:'DM',sans-serif;color:#1E1A17;position:relative;background:var(
 </style></head><body><div id="root"></div>
 <script>
 const Q=new URLSearchParams(location.search), MODO=Q.get('m')||'card';
-const D=JSON.parse(decodeURIComponent(Q.get('d')));
+const D=JSON.parse(Q.get('d'));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // paleta armorial do MODA: a cor de fundo muda com o dia da semana
 const PAL=[['#24366B','#24366B'],['#2F5D3A','#2F5D3A'],['#6E1F2A','#6E1F2A'],['#4A4F57','#24366B'],['#A63D1F','#6E1F2A'],['#24366B','#2F5D3A'],['#2F5D3A','#6E1F2A']];
